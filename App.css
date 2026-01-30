@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #ffdee9, #b5fffc);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  text-align: center;
+  width: 100%;
+  max-width: 1200px; /* ширина контейнера */
+  padding: 30px 20px;
+}
+
+.title {
+  font-size: 42px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.select {
+  padding: 14px 18px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: none;
+  background: white;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.select option {
+  color: #333;
+}
+
+.button {
+  margin-top: 30px;
+  padding: 14px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(45deg, #ff6b6b, #ff9f43);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: scale(1.08);
+}
+
+/* Сетка галереи — 4 картинки в ряд */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* ровно 4 колонки */
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Карточки */
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+  width: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+/* Картинки */
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Сообщения */
+.message {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #333;
+}
+
+.error {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+
+
+
+
+
